@@ -68,6 +68,17 @@ AI API 中转站（也叫 API 代理、API 网关）解决的核心问题：**�
 - 🤖 模型：GPT 系列、自研模型
 - ✨ 特色：有自研模型，产品线丰富
 
+### LinkAGI
+
+- 🔗 官网：[api.linktoagi.com](https://api.linktoagi.com)
+- 📍 地区：国内可访问
+- 💳 支付：支付宝、微信支付
+- 🤖 模型：GPT、Claude、Gemini、DeepSeek、Grok、GLM
+- ✨ 特色：按量计费，公开分组与模型价格；提供 [Codex、Claude Code、RikkaHub 安卓客户端接入文档](https://docs.linktoagi.com/)。
+- 💰 价格：Codex Sale / Plus / Pro / Pro+ 分组倍率分别为 0.08 / 0.15 / 0.25 / 0.35，其他模型分组不同，详见[价格页](https://api.linktoagi.com/pricing)及[公开价格数据](https://api.linktoagi.com/api/pricing)。
+- 🎁 试用：新用户按[活动说明](https://www.v2ex.com/t/1260660)注册、进群并留言，客服核对后发放 **5 元人民币站内 API 额度**；非注册自动到账，无每日签到。
+- 💬 用户评价：此条为运营方自荐，未提供独立用户评价。资料核对日期：2026-11-29。
+
 > 💡 **收录了你的中转站？** 欢迎 [提交 PR](../../pulls) 添加！
 
 ---
