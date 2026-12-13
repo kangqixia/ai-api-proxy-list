@@ -68,6 +68,14 @@ AI API 中转站（也叫 API 代理、API 网关）解决的核心问题：**�
 - 🤖 模型：GPT 系列、自研模型
 - ✨ 特色：有自研模型，产品线丰富
 
+### YisamaAPI
+
+- 🔗 官网：[api.yisama.asia](https://api.yisama.asia/)
+- 💳 支付：余额充值，按[模型及分组](https://api.yisama.asia/pricing)计费
+- 🤖 模型：GPT、Claude、Gemini、Grok、DeepSeek 等
+- ✨ 特色：支持文本、图像和视频生成，注册赠送 1 美元站内额度，支持每日签到
+- 💬 用户评价：站方自荐，暂未提供独立用户评价
+
 > 💡 **收录了你的中转站？** 欢迎 [提交 PR](../../pulls) 添加！
 
 ---
