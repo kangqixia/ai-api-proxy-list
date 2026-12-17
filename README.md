@@ -72,6 +72,15 @@ AI API 中转站（也叫 API 代理、API 网关）解决的核心问题：**�
 
 ---
 
+### MiniMax Direct Relay
+
+- 🔗 官网：[relay.xawd.my.id](https://relay.xawd.my.id)
+- 📍 地区：海外
+- 💳 支付：预付（QRIS / 银行转账），确认到账后发放正式 Key
+- 🤖 模型：MiniMax M2.7、M2.5、M2.7-highspeed、M2.5-highspeed、M3、M3.1-Flash
+- ✨ 特色：OpenAI 与 Anthropic 双协议兼容，只改 `base_url` 即可接入；按 Key 计量用量，支持流式
+- 💬 用户评价：自建号池实测稳定，可先用免费试用 Key 压测再决定充值
+
 ## 自建方案
 
 如果你有海外服务器和运维能力，可以自建代理：
